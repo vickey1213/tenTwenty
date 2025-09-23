@@ -1,26 +1,70 @@
 @import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+body {
+  font-family: "Work Sans", sans-serif;
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@keyframes loaderTop {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@keyframes loaderRight {
+  from {
+    height: 0;
+  }
+  to {
+    height: 100%;
+  }
+}
+
+@keyframes loaderBottom {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes loaderLeft {
+  from {
+    height: 0;
+  }
+  to {
+    height: 100%;
+  }
+}
+
+.animate-loaderTop {
+  animation: loaderTop 1.25s linear forwards;
+  animation-delay: 0s;
+}
+
+.animate-loaderRight {
+  animation: loaderRight 1.25s linear forwards;
+  animation-delay: 1.25s;
+}
+
+.animate-loaderBottom {
+  animation: loaderBottom 1.25s linear forwards;
+  animation-delay: 2.5s;
+}
+
+.animate-loaderLeft {
+  animation: loaderLeft 1.25s linear forwards;
+  animation-delay: 3.75s;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
 }
